@@ -1,0 +1,4 @@
+packages:
+  - 'mcp-amadeus-stdio'
+  - 'mcp-amadeus'
+  - 'travel-ai'

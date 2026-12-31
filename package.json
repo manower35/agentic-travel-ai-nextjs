@@ -1,0 +1,22 @@
+{
+  "name": "agentic-travel-ai-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Companion-style Agentic AI Travel Planner monorepo inspired by 'Building Agentic AI Apps with Next.js and TypeScript' (Salim Laimeche & Glaucia Lemos, Packt)",
+  "workspaces": [
+    "mcp-amadeus-stdio",
+    "mcp-amadeus",
+    "travel-ai"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=travel-ai",
+    "dev:mcp-http": "npm run dev --workspace=mcp-amadeus",
+    "dev:mcp-stdio": "npm run dev --workspace=mcp-amadeus-stdio",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspace=travel-ai"
+  },
+  "engines": {
+    "node": ">=20.10.0"
+  }
+}
